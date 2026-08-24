@@ -22,7 +22,8 @@ font Vs No font
 
 #
 
-<img width="1366" height="768" alt="text2photo-2c108ac43c150ed8d350ec037a44cc83" src="https://github.com/user-attachments/assets/539f7411-111d-4d25-b244-507ac7ab92bc" />
+<img width="1821" height="1024" alt="Screenshot From 2026-08-24 17-34-31" src="https://github.com/user-attachments/assets/e110b2c3-b2e3-4548-8756-8792e9389dbd" />
+
 
  # Installation
 
