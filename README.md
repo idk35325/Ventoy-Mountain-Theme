@@ -4,7 +4,6 @@ A clean, Mountain  Ventoy bootloader theme
 <img width="3840" height="2560" alt="edited-photo" src="https://github.com/user-attachments/assets/ca1144e2-f590-47f3-800e-719437eac1be" />
 
 
-#
 
 # Screenshots
 
@@ -12,12 +11,11 @@ A clean, Mountain  Ventoy bootloader theme
 
 
 
-# 
 
 font Vs No font
 
 
- #
+
 
  <img width="1366" height="768" alt="text2photo-745580e5ffa92fc94bb2e4b075c882fe" src="https://github.com/user-attachments/assets/20aa9e49-ae0e-40bf-ad5f-b37755e93fb1" />
 
@@ -30,16 +28,10 @@ font Vs No font
 
  Just : Copy "ventoy" folder to Root of USB Drive.
 
-#
 
 Windows:
 X:\ventoy
 
-#
 
 Linux:
 /run/media/[USERNAME]/[USB DRIVE]/ventoy
-
-#
-
-# https://www.opendesktop.org/p/2369418/
